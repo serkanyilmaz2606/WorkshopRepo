@@ -1,0 +1,20 @@
+git:(version kontrol sistemi)
+Git, acık kaynaklı ve dağıtık bir cversion kontrol sistemidir. yazılım projelerinde degişikliklerin izlenmesi için kullanılır
+linus torvalds yapmış
+Sunversion(SVN), Mercurial, Perforce, Bazaar, TFS
+
+
+github:
+git version sistemini kullanarak projelerimiai saklamammıza yarıyan bir platfırmdur
+gitlab, Bitbucket,SourceForge, Gitea, Gogs gibi
+
+Visual Studia için .gtignore dosyası     ..
+
+https://github.com/github/gitignore/blob/71eddf97b6d7ccae140c075aab37aa4cc5a13b7f/VisualStudio.gitignore
+
+dosya yolu gitbash üzerinde
+cd 'D:\yazılım çalışmalarım\canermollaoglu\Kodlama\gitgithub' boşluk ve tırnak onemlı
+
+
+
+pwd bulunduğumuz konumu gösterir
